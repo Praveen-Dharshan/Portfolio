@@ -20,7 +20,7 @@ const Work = () => {
                   </div>
                   <div className="mt-3 mt-md-0 text-md-end flex-shrink-0">
                     <span className="badge bg-light text-dark rounded-pill px-4 py-2 fs-6 mb-2 border border-secondary border-opacity-25 shadow-sm">
-                      <i className="bi bi-calendar3 me-2 text-primary"></i>June 2021 - Present
+                      <i className="bi bi-calendar3 me-2 text-primary"></i>June 2021 - June 2026
                     </span>
                     <p className="text-secondary small fw-semibold mb-0 text-uppercase letter-spacing-1">Non-IT Sector</p>
                   </div>

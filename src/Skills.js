@@ -5,7 +5,7 @@ export default function Skills() {
         {
             category: "Frontend Development",
             icon: "</>", /* Text placeholder if icons not installed */
-            skills: ["HTML5", "CSS3", "Bootstrap", "React JS"],
+            skills: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "React JS"],
             gradient: "linear-gradient(135deg, #0ea5e9, #3b82f6)"
         },
         {
@@ -17,7 +17,7 @@ export default function Skills() {
         {
             category: "Development Tools",
             icon: "⚙️",
-            skills: ["VS Code", "Google Antigravity", "Git & GitHub", "Postman", "Thunder Client"],
+            skills: ["VS Code", "Google Antigravity", "GitHub", "Thunder Client"],
             gradient: "linear-gradient(135deg, #f59e0b, #d97706)"
         }
     ];

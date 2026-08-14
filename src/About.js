@@ -17,9 +17,9 @@ export default function About() {
                                 Full Stack Java Developer
                             </h2>
                             <p className="lead text-light text-opacity-75 mb-5 lh-base" style={{ maxWidth: '850px', fontSize: '1.1rem' }}>
-                                A motivated and detail-oriented aspiring Full-Stack Developer seeking an opportunity to work in a dynamic environment that fosters learning and professional growth. Proficient in HTML, CSS, JavaScript, Core Java, Spring Boot, REST APIs, and MySQL, with a strong understanding of Object-Oriented Programming and MVC architecture. Eager to continuously enhance my skills and contribute effectively to organizational success.
+                                A motivated and detail-oriented aspiring Full-Stack Developer seeking an opportunity to work in a dynamic environment that fosters learning and professional growth. Proficient in HTML, CSS, Bootstrap, JavaScript, React JS, Core Java, Spring Boot, REST APIs, and MySQL, with a strong understanding of Object-Oriented Programming and MVC architecture. Eager to continuously enhance my skills and contribute effectively to organizational success.
                             </p>
-                            
+
                             <div className="d-flex flex-wrap gap-3 justify-content-center justify-content-md-start">
                                 <a href="#get-in-touch" className="btn btn-primary btn-lg rounded-pill px-4 py-3 fw-bold shadow-sm transition-hover" style={{ background: 'linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%)', border: 'none' }}>
                                     Hire Me
@@ -35,11 +35,11 @@ export default function About() {
                         <div className="position-relative d-inline-block">
                             {/* Decorative glowing background */}
                             <div className="position-absolute top-50 start-50 translate-middle rounded-circle" style={{ width: '105%', height: '105%', background: 'linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%)', opacity: '0.2', zIndex: 0, filter: 'blur(15px)' }}></div>
-                            
+
                             {/* Profile Image - Replace src with your actual image path */}
-                            <img 
-                                src="https://ui-avatars.com/api/?name=Praveen+Dharshan&size=400&background=1e293b&color=fff&font-size=0.33" 
-                                alt="Praveen Dharshan" 
+                            <img
+                                src="https://ui-avatars.com/api/?name=Praveen+Dharshan&size=400&background=1e293b&color=fff&font-size=0.3"
+                                alt="Praveen Dharshan"
                                 className="img-fluid rounded-circle position-relative shadow-lg border border-4"
                                 style={{ zIndex: 1, maxWidth: '100%', height: 'auto', aspectRatio: '1/1', objectFit: 'cover', borderColor: '#1e293b' }}
                             />
